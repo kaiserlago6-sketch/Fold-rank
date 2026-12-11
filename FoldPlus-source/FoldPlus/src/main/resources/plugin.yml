@@ -1,0 +1,23 @@
+name: FoldPlus
+version: 1.0
+main: com.foldplus.FoldPlus
+api-version: '1.21'
+description: Fold+ rank perks - villager discount, double ores, /string
+
+commands:
+  string:
+    description: Get string (Fold+ only)
+    permission: foldplus.rank
+    usage: /string
+  foldplus:
+    description: FoldPlus admin command
+    permission: foldplus.admin
+    usage: /foldplus reload
+
+permissions:
+  foldplus.rank:
+    description: Gives all Fold+ perks
+    default: false
+  foldplus.admin:
+    description: Reload the plugin config
+    default: op

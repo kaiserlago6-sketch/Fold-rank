@@ -1,0 +1,20 @@
+# Percent off villager trades for Fold+ players (50 = half price)
+villager-discount-percent: 50
+
+# Chance (in percent) that mining an ore drops double
+double-ore-chance-percent: 25
+
+string:
+  # true = fill every free slot with string (64 per empty slot)
+  # false = only give the fixed "amount" below
+  fill-inventory: true
+  # Only used when fill-inventory is false
+  amount: 64
+  # Seconds between uses (0 = no cooldown)
+  cooldown-seconds: 30
+
+messages:
+  string-given: "&aYou received &f%amount% string&a."
+  string-full: "&cYour inventory is full. Free up some space first."
+  string-cooldown: "&cWait &f%seconds%s &cbefore using /string again."
+  no-permission: "&cThis is a Fold+ perk."
